@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="homeStyle.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Instrument+Serif:ital@0;1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Portfolio</title>
+
+</head>
+<body>
+
+<!-- BOTTONE "CHANGE THEME" & BANDIERE -->
+
+<div class="topControls">
+  <button class="theme-btn" data-i18n="theme-btn">Change Theme</button>
+
+  <div class="langSelector">
+    <!-- Inglese (UK) -->
+    <button class="lang-btn active" data-lang="en" aria-label="English">
+      <svg viewBox="0 0 60 30" width="22" height="14">
+        <rect width="60" height="30" fill="#012169"/>
+        <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+        <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="3"/>
+        <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+        <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+      </svg>
+    </button>
+
+    <!-- Italiano -->
+    <button class="lang-btn" data-lang="it" aria-label="Italiano">
+      <svg viewBox="0 0 3 2" width="22" height="14">
+        <rect width="1" height="2" x="0" fill="#009246"/>
+        <rect width="1" height="2" x="1" fill="#ffffff"/>
+        <rect width="1" height="2" x="2" fill="#ce2b37"/>
+      </svg>
+    </button>
+
+    <!-- Francese -->
+    <button class="lang-btn" data-lang="fr" aria-label="Français">
+      <svg viewBox="0 0 3 2" width="22" height="14">
+        <rect width="1" height="2" x="0" fill="#002395"/>
+        <rect width="1" height="2" x="1" fill="#ffffff"/>
+        <rect width="1" height="2" x="2" fill="#ed2939"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+
+<!-- TESTO "ABOUT ME" CHE EMERGE DALL'ACQUA -->
+<div class="aboutOverlay" id="aboutBox">
+    <p data-i18n="aboutText">
+        Still learning the ropes of web development, one wave at a time.
+I’m a beginner coder building this portfolio from scratch to experiment and grow my skills.
+    </p>
+</div>
+<svg style="display: none;">
+  <filter id="water-ripple">
+    <feTurbulence id="turbulence" type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+    <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="35" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
+
+<!-- CONTATTI -->
+
+<div class="contactOverlay" id="contactBox">
+    <p data-i18n="contactText">
+        +330646154307 • Silverxx@hotmail.it
+    </p>
+</div>
+<svg style="display: none;">
+  <filter id="water-ripple">
+    <feTurbulence id="turbulence" type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+    <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="35" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
+
+<!-- ANIMAZIONE BARCA -->
+
+<!-- Motoscafo fotorealistico visto dall'alto con scia -->
+<div class="boatTopView" aria-hidden="true">
+  <svg viewBox="0 0 340 120" width="230" height="82">
+    <defs>
+      <!-- Sfumatura scia esterna a V -->
+      <linearGradient id="wakeOuter" x1="1" y1="0" x2="0" y2="0">
+        <stop offset="0%" stop-color="rgba(255, 255, 255, 0.55)" />
+        <stop offset="45%" stop-color="rgba(210, 240, 255, 0.25)" />
+        <stop offset="100%" stop-color="rgba(255, 255, 255, 0)" />
+      </linearGradient>
+
+      <!-- Sfumatura scia centrale dell'elica -->
+      <linearGradient id="wakeCore" x1="1" y1="0" x2="0" y2="0">
+        <stop offset="0%" stop-color="rgba(255, 255, 255, 0.85)" />
+        <stop offset="60%" stop-color="rgba(255, 255, 255, 0.3)" />
+        <stop offset="100%" stop-color="rgba(255, 255, 255, 0)" />
+      </linearGradient>
+
+      <!-- Sfumatura 3D per lo scafo bianco -->
+      <linearGradient id="hullGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#ffffff" />
+        <stop offset="50%" stop-color="#f1f5f9" />
+        <stop offset="100%" stop-color="#cbd5e1" />
+      </linearGradient>
+
+      <!-- Ponte in legno teak -->
+      <linearGradient id="teakDeck" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#9a6b42" />
+        <stop offset="100%" stop-color="#b88456" />
+      </linearGradient>
+
+      <!-- Vetro parabrezza fumé con riflesso -->
+      <linearGradient id="windshield" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#0f172a" />
+        <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.7" />
+        <stop offset="100%" stop-color="#020617" />
+      </linearGradient>
+
+      <!-- Ombra della barca sull'acqua -->
+      <filter id="boatShadow" x="-30%" y="-30%" width="160%" height="160%">
+        <feDropShadow dx="-4" dy="8" stdDeviation="4" flood-color="#02101f" flood-opacity="0.65" />
+      </filter>
+
+      <!-- Filtro acqua increspata per la scia -->
+      <filter id="wake-ripple" x="-20%" y="-20%" width="140%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.06 0.16" numOctaves="3" seed="4" result="noise">
+          <animate attributeName="baseFrequency" values="0.06 0.16; 0.08 0.19; 0.06 0.16" dur="3.5s" repeatCount="indefinite" />
+        </feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="13" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+
+    <!-- 1. SCIA SULL'ACQUA -->
+    <g filter="url(#wake-ripple)">
+      <!-- Onde laterali a V -->
+      <polygon points="225,60 10,12 65,60 10,108" fill="url(#wakeOuter)" />
+      <!-- Turbolenza centrale del motore -->
+      <polygon points="222,60 35,51 35,69" fill="url(#wakeCore)" />
+    </g>
+
+    <!-- 2. SCAFO E DETTAGLI (con ombra sull'acqua) -->
+    <g filter="url(#boatShadow)">
+      <!-- Motore fuoribordo a poppa -->
+      <rect x="215" y="55" width="11" height="10" rx="2" fill="#1e293b" />
+      <rect x="216" y="57" width="4" height="6" rx="1" fill="#64748b" />
+
+      <!-- Scafo principale -->
+      <path d="M 224,45 
+               L 265,45 
+               Q 295,46 316,60 
+               Q 295,74 265,75 
+               L 224,75 
+               Q 221,60 224,45 Z" 
+            fill="url(#hullGrad)" />
+
+      <!-- Bordo interno / Falchetta -->
+      <path d="M 228,48 
+               L 264,48 
+               Q 288,49 306,60 
+               Q 288,71 264,72 
+               L 228,72 Z" 
+            fill="#e2e8f0" />
+
+      <!-- Ponte in legno teak -->
+      <path d="M 230,50 
+               L 263,50 
+               Q 285,51 302,60 
+               Q 285,69 263,70 
+               L 230,70 Z" 
+            fill="url(#teakDeck)" />
+
+      <!-- Cuscineria prendisole di prua -->
+      <path d="M 276,52 Q 290,53 300,60 Q 290,67 276,68 Z" fill="#f8fafc" />
+
+      <!-- Parabrezza curvo in vetro -->
+      <path d="M 263,49 Q 275,60 263,71 L 268,71 Q 280,60 268,49 Z" fill="url(#windshield)" />
+
+      <!-- Sedili del pozzetto -->
+      <rect x="247" y="51" width="7" height="7" rx="1.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.5" />
+      <rect x="247" y="62" width="7" height="7" rx="1.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.5" />
+
+      <!-- Divanetto di poppa -->
+      <rect x="231" y="51" width="6" height="18" rx="2" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.5" />
+    </g>
+  </svg>
+</div>
+
+
+<!-- CONTENITORE MAIN CONTENT -->
+
+    <div class="mainContent">
+    <div class="titleContainer"><h1 data-i18n="heroTitle">Welcome to my Portfolio</h1></div>
+    <div class="linkContainer">
+        <a href="#" id="aboutLink" data-i18n="aboutLink">About Me</a> •
+        <a href="platinum-tracker.php">Platinum Tracker</a> •
+        <a href="bar-minigame.php">Bar Minigame</a> •
+        <a href="guitar-minigame.php">Guitar Minigame</a> •
+        <a href="#" id="contactLink" data-i18n="contactLink">Contacts</a>
+    </div>
+    </div>
+<script src="homeScript.js"></script>
+</body>
+</html>
