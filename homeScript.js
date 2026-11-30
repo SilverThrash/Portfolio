@@ -50,6 +50,66 @@ document.addEventListener("click", (e) => {
   }
 });
 
+const platinumLink = document.getElementById("platinumLink");
+const platinumBox = document.getElementById("platinumBox");
+
+platinumLink.addEventListener("click", (e) => {
+  e.preventDefault();
+  platinumBox.classList.toggle("emerge");
+});
+
+document.addEventListener("click", (e) => {
+  if (
+    platinumBox.classList.contains("emerge") &&
+    !platinumBox.contains(e.target) &&
+    e.target !== platinumLink &&
+    e.target !== themeBtn &&
+    !e.target.closest(".langSelector")
+  ) {
+    platinumBox.classList.remove("emerge");
+  }
+});
+
+const barLink = document.getElementById("barLink");
+const barBox = document.getElementById("barBox");
+
+barLink.addEventListener("click", (e) => {
+  e.preventDefault();
+  barBox.classList.toggle("emerge");
+});
+
+document.addEventListener("click", (e) => {
+  if (
+    barBox.classList.contains("emerge") &&
+    !barBox.contains(e.target) &&
+    e.target !== barLink &&
+    e.target !== themeBtn &&
+    !e.target.closest(".langSelector")
+  ) {
+    barBox.classList.remove("emerge");
+  }
+});
+
+const guitarLink = document.getElementById("guitarLink");
+const guitarBox = document.getElementById("guitarBox");
+
+guitarLink.addEventListener("click", (e) => {
+  e.preventDefault();
+  guitarBox.classList.toggle("emerge");
+});
+
+document.addEventListener("click", (e) => {
+  if (
+    guitarBox.classList.contains("emerge") &&
+    !guitarBox.contains(e.target) &&
+    e.target !== guitarLink &&
+    e.target !== themeBtn &&
+    !e.target.closest(".langSelector")
+  ) {
+    guitarBox.classList.remove("emerge");
+  }
+});
+
 const translations = {
   en: {
     themeBtn: "Change Theme",

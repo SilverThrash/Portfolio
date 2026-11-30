@@ -13,7 +13,6 @@
 <body>
 
 <!-- BOTTONE "CHANGE THEME" & BANDIERE -->
-
 <div class="topControls">
   <button class="theme-btn" data-i18n="theme-btn">Change Theme</button>
 
@@ -49,7 +48,6 @@
   </div>
 </div>
 
-
 <!-- TESTO "ABOUT ME" CHE EMERGE DALL'ACQUA -->
 <div class="aboutOverlay" id="aboutBox">
     <p data-i18n="aboutText">
@@ -64,8 +62,46 @@ I’m a beginner coder building this portfolio from scratch to experiment and gr
   </filter>
 </svg>
 
-<!-- CONTATTI -->
+<!-- PLATINUM TRACKER -->
+<div class="platinumOverlay" id="platinumBox">
+    <p data-i18n="platinumText">
+        A Platinum Tracker: <br> description <br> <a class="projectLink" href="platinum-tracker.php">Platinum Tracker</a>
+    </p>
+</div>
+<svg style="display: none;">
+  <filter id="water-ripple">
+    <feTurbulence id="turbulence" type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+    <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="35" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
 
+<!-- BAR MINIGAME -->
+<div class="barOverlay" id="barBox">
+    <p data-i18n="barText">
+        A Bar Minigame: <br> description <br> <a class="projectLink" href="bar-minigame.php">Bar Minigame</a>
+    </p>
+</div>
+<svg style="display: none;">
+  <filter id="water-ripple">
+    <feTurbulence id="turbulence" type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+    <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="35" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
+
+<!-- GUITAR MINIGAME -->
+<div class="guitarOverlay" id="guitarBox">
+    <p data-i18n="guitarText">
+        A Guitar Minigame: <br> description <br> <a class="projectLink" href="guitar-minigame.php">Guitar Minigame</a>
+    </p>
+</div>
+<svg style="display: none;">
+  <filter id="water-ripple">
+    <feTurbulence id="turbulence" type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+    <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="35" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
+
+<!-- CONTATTI -->
 <div class="contactOverlay" id="contactBox">
     <p data-i18n="contactText">
         +330646154307 • Silverxx@hotmail.it
@@ -187,16 +223,15 @@ I’m a beginner coder building this portfolio from scratch to experiment and gr
   </svg>
 </div>
 
-
 <!-- CONTENITORE MAIN CONTENT -->
 
     <div class="mainContent">
     <div class="titleContainer"><h1 data-i18n="heroTitle">Welcome to my Portfolio</h1></div>
     <div class="linkContainer">
         <a href="#" id="aboutLink" data-i18n="aboutLink">About Me</a> •
-        <a href="platinum-tracker.php">Platinum Tracker</a> •
-        <a href="bar-minigame.php">Bar Minigame</a> •
-        <a href="guitar-minigame.php">Guitar Minigame</a> •
+        <a href="#" id="platinumLink" data-i18n="platinumLink">Platinum Tracker</a> •
+        <a href="#" id="barLink" data-i18n="barLink">Bar Minigame</a> •
+        <a href="#" id="guitarLink" data-i18n="guitarLink">Guitar Minigame</a> •
         <a href="#" id="contactLink" data-i18n="contactLink">Contacts</a>
     </div>
     </div>
