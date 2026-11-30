@@ -116,21 +116,30 @@ const translations = {
     heroTitle: "Welcome to my Portfolio",
     contactLink: "Contacts",
     aboutLink: "About Me",
-    aboutText: "Still learning the ropes of web development, one wave at a time. I’m a beginner coder building this portfolio from scratch to experiment and grow my skills."
+    aboutText: "Still learning the ropes of web development, one wave at a time. I’m a beginner coder building this portfolio from scratch to experiment and grow my skills.",
+    platinumText: "description",
+    barText: "description",
+    guitarText: "description"
   },
   it: {
     themeBtn: "Cambia Tema",
     heroTitle: "Benvenuto nel mio Portfolio",
     contactLink: "Contatti",
     aboutLink: "Chi Sono",
-    aboutText: "Sto ancora imparando le basi dello sviluppo web, un passo alla volta. Sono un programmatore alle prime armi e sto costruendo questo portfolio da zero per fare esperimenti e accrescere le mie competenze."
+    aboutText: "Sto ancora imparando le basi dello sviluppo web, un passo alla volta. Sono un programmatore alle prime armi e sto costruendo questo portfolio da zero per fare esperimenti e accrescere le mie competenze.",
+    platinumText: "descrizione",
+    barText: "descrizione",
+    guitarText: "descrizione"
   },
   fr: {
     themeBtn: "Changer de Thème",
     heroTitle: "Bienvenue sur mon Portfolio",
     contactLink: "Contacts",
     aboutLink: "À Propos",
-    aboutText: "J’apprends encore les ficelles du développement web, étape par étape. En tant que développeur débutant, je conçois ce portfolio de toutes pièces pour expérimenter et développer mes compétences."
+    aboutText: "J’apprends encore les ficelles du développement web, étape par étape. En tant que développeur débutant, je conçois ce portfolio de toutes pièces pour expérimenter et développer mes compétences.",
+    platinumText: "description",
+    barText: "description",
+    guitarText: "description"
   }
 };
 
