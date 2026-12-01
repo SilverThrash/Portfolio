@@ -28,7 +28,7 @@ body::before {
   );
 }
 
-.theme-btn{
+.themeBtn{
     font-family: "Instrument Serif", serif;
     font-weight: 400;
     font-style: normal;
@@ -41,7 +41,7 @@ body::before {
     border: none;
 }
 
-.theme-btn:hover {
+.themeBtn:hover {
     cursor: pointer;
 }
 
@@ -79,7 +79,7 @@ body::before {
 
 .titleContainer,
 .linkContainer a,
-.theme-btn {
+.themeBtn {
   text-shadow: 
     0 2px 4px rgba(0, 0, 0, 0.4),
     0 8px 24px rgba(0, 0, 0, 0.6);
@@ -143,7 +143,7 @@ body::before {
     width: 88%;
   }
 
-  .theme-btn {
+  .themeBtn {
     top: 16px;
     right: 16px;
     font-size: 1.1rem;
@@ -166,12 +166,16 @@ body::before {
   animation: sailDiagonal 38s linear infinite;
 }
 
+body.theme-2 .boatTopView {
+  filter: grayscale(100%) contrast(1.2);
+}
+
 @keyframes sailDiagonal {
   0% {
-    transform: translate(0, 0) rotate(-7deg);
+    transform: translate(0, 0) rotate(-12deg);
   }
   100% {
-    transform: translate(calc(100vw + 500px), -45vh) rotate(-7deg);
+    transform: translate(calc(100vw + 500px), -45vh) rotate(-12deg);
   }
 }
 

@@ -3,7 +3,7 @@ document.addEventListener("mousemove", (e) => {
     document.body.style.setProperty("--y", e.clientY + "px");
   });
 
-  const themeBtn = document.querySelector(".theme-btn");
+  const themeBtn = document.querySelector(".themeBtn");
 
 themeBtn.addEventListener("click", () => {
   document.body.classList.toggle("theme-2");
@@ -128,7 +128,7 @@ const translations = {
     aboutLink: "Chi Sono",
     aboutText: "Sto ancora imparando le basi dello sviluppo web, un passo alla volta. Sono un programmatore alle prime armi e sto costruendo questo portfolio da zero per fare esperimenti e accrescere le mie competenze.",
     platinumText: `A Platinum Tracker: <br> descrizione <br> <a class="projectLink" href="platinum-tracker.php">Platinum Tracker</a>`,
-    barText: `A Bar Minigame: <br> descrizione <br> <a class="projectLink" href="bar-minigame.php">Bar Minigame</a>`,
+    barText: `A Bar Minigame: <br> description <br> <a class="projectLink" href="bar-minigame.php">Bar Minigame</a>`,
     guitarText: `A Guitar Minigame: <br> descrizione <br> <a class="projectLink" href="guitar-minigame.php">Guitar Minigame</a>`
   },
   fr: {
