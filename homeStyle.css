@@ -355,7 +355,7 @@ body.theme-2 .boatTopView {
   pointer-events: auto;
 }
 
-.guitarOverlay {
+.combatOverlay {
   position: fixed;
   top: 50%;
   left: 50%;
@@ -383,7 +383,7 @@ body.theme-2 .boatTopView {
 }
 
 /* Stato in superficie */
-.guitarOverlay.emerge {
+.combatOverlay.emerge {
   opacity: 1;
   transform: translate(-50%, -50%) scale(1);
   filter: blur(0px); /* Rimuove sfocatura e increspatura */

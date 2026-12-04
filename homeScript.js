@@ -90,23 +90,23 @@ document.addEventListener("click", (e) => {
   }
 });
 
-const guitarLink = document.getElementById("guitarLink");
-const guitarBox = document.getElementById("guitarBox");
+const combatLink = document.getElementById("combatLink");
+const combatBox = document.getElementById("combatBox");
 
-guitarLink.addEventListener("click", (e) => {
+combatLink.addEventListener("click", (e) => {
   e.preventDefault();
-  guitarBox.classList.toggle("emerge");
+  combatBox.classList.toggle("emerge");
 });
 
 document.addEventListener("click", (e) => {
   if (
-    guitarBox.classList.contains("emerge") &&
-    !guitarBox.contains(e.target) &&
-    e.target !== guitarLink &&
+    combatBox.classList.contains("emerge") &&
+    !combatBox.contains(e.target) &&
+    e.target !== combatLink &&
     e.target !== themeBtn &&
     !e.target.closest(".langSelector")
   ) {
-    guitarBox.classList.remove("emerge");
+    combatBox.classList.remove("emerge");
   }
 });
 
@@ -119,7 +119,8 @@ const translations = {
     aboutText: "Still learning the ropes of web development, one wave at a time. I’m a beginner coder building this portfolio from scratch to experiment and grow my skills.",
     platinumText: `A Platinum Tracker: <br> description <br> <a class="projectLink" href="platinum-tracker.php">Platinum Tracker</a>`,
     barText: `A Bar Minigame: <br> description <br> <a class="projectLink" href="bar-minigame.php">Bar Minigame</a>`,
-    guitarText: `A Guitar Minigame: <br> description <br> <a class="projectLink" href="guitar-minigame.php">Guitar Minigame</a>`
+    combatText: `<span style="color:white;font-weight: bold;text-decoration: underline;">WWE Heroes:</span> <br> WWE Heroes is a wrestling-inspired web application developed in PHP. The project dynamically handles the creation of custom fighters categorized by class (Powerhouse, Cruiserweight, Technician, Brawler) as well as the selection of preset characters, showcasing game logic, form handling, and server-side data manipulation.
+ <br> <a class="projectLink" href="https://samuel-jeucombat.prepa.garage404.com/index.php">Play WWE Heroes!</a>`
   },
   it: {
     themeBtn: "Cambia Tema",
@@ -129,7 +130,8 @@ const translations = {
     aboutText: "Sto ancora imparando le basi dello sviluppo web, un passo alla volta. Sono un programmatore alle prime armi e sto costruendo questo portfolio da zero per fare esperimenti e accrescere le mie competenze.",
     platinumText: `A Platinum Tracker: <br> descrizione <br> <a class="projectLink" href="platinum-tracker.php">Platinum Tracker</a>`,
     barText: `A Bar Minigame: <br> description <br> <a class="projectLink" href="bar-minigame.php">Bar Minigame</a>`,
-    guitarText: `A Guitar Minigame: <br> descrizione <br> <a class="projectLink" href="guitar-minigame.php">Guitar Minigame</a>`
+    combatText: `<span style="color:white;font-weight: bold;text-decoration: underline;">WWE Heroes:</span> <br> WWE Heroes è una web application sviluppata in PHP ispirata al wrestling. Il progetto gestisce dinamicamente la creazione di lottatori personalizzati suddivisi per classi (Powerhouse, Cruiserweight, Technician, Brawler) e la selezione di personaggi predefiniti, mettendo in pratica logiche di gioco, gestione dei form e manipolazione dei dati lato server.
+ <br> <a class="projectLink" href="https://samuel-jeucombat.prepa.garage404.com/index.php">Gioca a WWE Heroes!</a>`
   },
   fr: {
     themeBtn: "Changer de Thème",
@@ -139,7 +141,8 @@ const translations = {
     aboutText: "J’apprends encore les ficelles du développement web, étape par étape. En tant que développeur débutant, je conçois ce portfolio de toutes pièces pour expérimenter et développer mes compétences.",
     platinumText: `A Platinum Tracker: <br> description <br> <a class="projectLink" href="platinum-tracker.php">Platinum Tracker</a>`,
     barText: `A Bar Minigame: <br> description <br> <a class="projectLink" href="bar-minigame.php">Bar Minigame</a>`,
-    guitarText: `A Guitar Minigame: <br> description <br> <a class="projectLink" href="guitar-minigame.php">Guitar Minigame</a>`
+    combatText: `<span style="color:white;font-weight: bold;text-decoration: underline;">WWE Heroes:</span> <br> WWE Heroes est une application web développée en PHP et inspirée de l'univers du catch. Le projet gère dynamiquement la création de combattants personnalisés répartis par classes (Powerhouse, Cruiserweight, Technician, Brawler) ainsi que la sélection de personnages prédéfinis, mettant en pratique la logique de jeu, la gestion des formulaires et la manipulation de données côté serveur.
+ <br> <a class="projectLink" href="https://samuel-jeucombat.prepa.garage404.com/index.php">Jouez à WWE Heroes!</a>`
   }
 };
 
